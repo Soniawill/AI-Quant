@@ -14,8 +14,8 @@
       "final_equity": 113541.68,
       "total_return": 0.1354,
       "total_return_pct": 13.54,
-      "annual_return": 0.0432,
-      "annual_return_pct": 4.32,
+      "annual_return": 0.0433,
+      "annual_return_pct": 4.33,
       "max_drawdown": -0.6256,
       "max_drawdown_pct": -62.56,
       "sharpe_ratio": 0.299,
@@ -26,13 +26,13 @@
       "avg_win": 24758.36,
       "avg_loss": -12921.81,
       "benchmark": {
-        "total_return": 0.5077,
-        "total_return_pct": 50.77,
-        "annual_return": 0.1467,
-        "annual_return_pct": 14.67,
+        "total_return": 0.4998,
+        "total_return_pct": 49.98,
+        "annual_return": 0.1448,
+        "annual_return_pct": 14.48,
         "max_drawdown": -0.4429,
         "max_drawdown_pct": -44.29,
-        "sharpe_ratio": 0.536
+        "sharpe_ratio": 0.533
       }
     },
     {
@@ -44,8 +44,8 @@
       "final_equity": 379885.15,
       "total_return": 2.7989,
       "total_return_pct": 279.89,
-      "annual_return": 0.5603,
-      "annual_return_pct": 56.03,
+      "annual_return": 0.561,
+      "annual_return_pct": 56.1,
       "max_drawdown": -0.5738,
       "max_drawdown_pct": -57.38,
       "sharpe_ratio": 1.06,
@@ -56,13 +56,13 @@
       "avg_win": 61827.73,
       "avg_loss": -20918.71,
       "benchmark": {
-        "total_return": 1.7382,
-        "total_return_pct": 173.82,
-        "annual_return": 0.399,
-        "annual_return_pct": 39.9,
+        "total_return": 1.9329,
+        "total_return_pct": 193.29,
+        "annual_return": 0.4319,
+        "annual_return_pct": 43.19,
         "max_drawdown": -0.7588,
         "max_drawdown_pct": -75.88,
-        "sharpe_ratio": 0.831
+        "sharpe_ratio": 0.862
       }
     },
     {
@@ -104,11 +104,11 @@
       "final_equity": 228585.29,
       "total_return": 1.2859,
       "total_return_pct": 128.59,
-      "annual_return": 0.3173,
-      "annual_return_pct": 31.73,
+      "annual_return": 0.3176,
+      "annual_return_pct": 31.76,
       "max_drawdown": -0.4265,
       "max_drawdown_pct": -42.65,
-      "sharpe_ratio": 0.868,
+      "sharpe_ratio": 0.869,
       "total_trades": 26,
       "win_rate": 0.3462,
       "win_rate_pct": 34.62,
@@ -116,13 +116,13 @@
       "avg_win": 43670.07,
       "avg_loss": -15375.23,
       "benchmark": {
-        "total_return": 1.53,
-        "total_return_pct": 153.0,
-        "annual_return": 0.3626,
-        "annual_return_pct": 36.26,
+        "total_return": 1.6378,
+        "total_return_pct": 163.78,
+        "annual_return": 0.3821,
+        "annual_return_pct": 38.21,
         "max_drawdown": -0.5571,
         "max_drawdown_pct": -55.71,
-        "sharpe_ratio": 0.836
+        "sharpe_ratio": 0.862
       }
     },
     {
