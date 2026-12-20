@@ -26,13 +26,13 @@
       "avg_win": 24758.36,
       "avg_loss": -12921.81,
       "benchmark": {
-        "total_return": 0.4998,
-        "total_return_pct": 49.98,
-        "annual_return": 0.1448,
-        "annual_return_pct": 14.48,
+        "total_return": 0.504,
+        "total_return_pct": 50.4,
+        "annual_return": 0.146,
+        "annual_return_pct": 14.6,
         "max_drawdown": -0.4429,
         "max_drawdown_pct": -44.29,
-        "sharpe_ratio": 0.533
+        "sharpe_ratio": 0.535
       }
     },
     {
@@ -44,11 +44,11 @@
       "final_equity": 379885.15,
       "total_return": 2.7989,
       "total_return_pct": 279.89,
-      "annual_return": 0.561,
-      "annual_return_pct": 56.1,
+      "annual_return": 0.5616,
+      "annual_return_pct": 56.16,
       "max_drawdown": -0.5738,
       "max_drawdown_pct": -57.38,
-      "sharpe_ratio": 1.06,
+      "sharpe_ratio": 1.061,
       "total_trades": 26,
       "win_rate": 0.3846,
       "win_rate_pct": 38.46,
@@ -56,13 +56,13 @@
       "avg_win": 61827.73,
       "avg_loss": -20918.71,
       "benchmark": {
-        "total_return": 1.9329,
-        "total_return_pct": 193.29,
-        "annual_return": 0.4319,
-        "annual_return_pct": 43.19,
+        "total_return": 1.8681,
+        "total_return_pct": 186.81,
+        "annual_return": 0.4217,
+        "annual_return_pct": 42.17,
         "max_drawdown": -0.7588,
         "max_drawdown_pct": -75.88,
-        "sharpe_ratio": 0.862
+        "sharpe_ratio": 0.853
       }
     },
     {
@@ -104,11 +104,11 @@
       "final_equity": 228585.29,
       "total_return": 1.2859,
       "total_return_pct": 128.59,
-      "annual_return": 0.3176,
-      "annual_return_pct": 31.76,
+      "annual_return": 0.318,
+      "annual_return_pct": 31.8,
       "max_drawdown": -0.4265,
       "max_drawdown_pct": -42.65,
-      "sharpe_ratio": 0.869,
+      "sharpe_ratio": 0.87,
       "total_trades": 26,
       "win_rate": 0.3462,
       "win_rate_pct": 34.62,
@@ -116,10 +116,10 @@
       "avg_win": 43670.07,
       "avg_loss": -15375.23,
       "benchmark": {
-        "total_return": 1.6378,
-        "total_return_pct": 163.78,
-        "annual_return": 0.3821,
-        "annual_return_pct": 38.21,
+        "total_return": 1.6342,
+        "total_return_pct": 163.42,
+        "annual_return": 0.3819,
+        "annual_return_pct": 38.19,
         "max_drawdown": -0.5571,
         "max_drawdown_pct": -55.71,
         "sharpe_ratio": 0.862
